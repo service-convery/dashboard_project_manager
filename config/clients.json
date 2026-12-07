@@ -14,7 +14,7 @@
     "name": "Dolomiti Superski",
     "listId": "901216840835",
     "pacchettiOre": [
-      { "label": "Pacchetto Marketing", "periodo": "stagionale", "ore": 167, "dataInizio": "2026-07-31", "dataFine": "2027-04-30", "tags": ["pacchetto_ore_marketing"] },
+      { "label": "Pacchetto Marketing", "periodo": "stagionale", "ore": 167, "dataInizio": "2026-07-01", "dataFine": "2027-04-30", "tags": ["pacchetto_ore_marketing"] },
       { "label": "Pacchetto Digital", "periodo": "stagionale", "ore": 256, "dataInizio": "2026-09-01", "dataFine": "2027-04-30", "tags": ["pacchetto_ore_digital"] },
       { "label": "Pacchetto Tracking & Manutenzione", "periodo": "stagionale", "ore": 64, "dataInizio": "2026-09-01", "dataFine": "2027-04-30", "tags": ["pacchetto_ore_tracking"] }
     ]
